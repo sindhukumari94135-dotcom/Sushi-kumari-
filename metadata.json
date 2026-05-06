@@ -1,0 +1,6 @@
+{
+  "name": "AI Drawing Book Generator",
+  "description": "Create printable AI-generated coloring book pages with a simple text prompt. Minimal and mobile-friendly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
